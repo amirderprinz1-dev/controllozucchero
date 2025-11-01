@@ -1,0 +1,12 @@
+{
+  "articles": [
+    {
+      "id": 1,
+      "file": "articoli/articolo-1.html",
+      "title": "Dieta Mediterranea e Glicemia",
+      "date": "2025-10-31",
+      "excerpt": "Guida scientifica al controllo glicemico.",
+      "categories": ["🥗 Alimentazione", "🔬 Scienza & Ricerca"]
+    }
+  ]
+}

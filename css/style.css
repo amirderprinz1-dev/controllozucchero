@@ -1,0 +1,347 @@
+
+/* --- 
+   CSS v2.1 - Architettura Professionale (AdSense Ready)
+   Strategia: Autorità, Leggibilità, SEO Semantico.
+--- */
+
+:root {
+  --colore-primario-scuro: #1a365d;
+  --colore-primario-medio: #2d5a87;
+  --colore-primario-chiaro: #3b82f6;
+  --colore-accento: #10b981; /* Verde per contrasto (es. tag) */
+  --colore-testo: #334155;
+  --colore-testo-secondario: #64748b;
+  --colore-sfondo: #f8fafc;
+  --colore-bordo: #e2e8f0;
+  --colore-bianco: #ffffff;
+  --colore-ombra: rgba(0, 0, 0, 0.05);
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--colore-sfondo);
+  color: var(--colore-testo);
+  line-height: 1.8; /* Migliore leggibilità */
+  font-size: 17px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* --- 1. Header & Navigazione (AdSense Ready) --- */
+.site-header {
+  background: var(--colore-bianco);
+  border-bottom: 1px solid var(--colore-bordo);
+  padding: 20px 0;
+  box-shadow: 0 4px 12px var(--colore-ombra);
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.site-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--colore-primario-scuro);
+  text-decoration: none;
+}
+.site-title span {
+  color: var(--colore-primario-chiaro);
+}
+
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+.main-nav li {
+  position: relative;
+  margin-left: 20px;
+}
+.main-nav a {
+  color: var(--colore-testo);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.main-nav a:hover {
+  background-color: #f1f5f9;
+  color: var(--colore-primario-chiaro);
+}
+
+/* Dropdown Menu (Richiesta AdSense) */
+.dropdown {
+  position: relative;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: var(--colore-bianco);
+  min-width: 200px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  border: 1px solid var(--colore-bordo);
+  z-index: 100;
+  top: 120%; /* Posizione sotto il link */
+  right: 0;
+}
+.dropdown-content a {
+  color: var(--colore-testo);
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  white-space: nowrap;
+}
+.dropdown-content a:hover {
+  background-color: #f1f5f9;
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* --- 2. Main Content & Article List --- */
+.page-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--colore-primario-scuro);
+  border-bottom: 3px solid var(--colore-primario-chiaro);
+  padding-bottom: 10px;
+  margin: 40px 0 30px 0;
+}
+.articles-list {
+  list-style: none;
+  padding: 0;
+}
+.article-card {
+  background: var(--colore-bianco);
+  border: 1px solid var(--colore-bordo);
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 30px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px var(--colore-ombra);
+}
+.article-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  border-color: var(--colore-primario-chiaro);
+}
+.article-card h2 {
+  margin-top: 0;
+  font-size: 1.8rem;
+}
+.article-card h2 a {
+  color: var(--colore-primario-scuro);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.article-card h2 a:hover {
+  color: var(--colore-primario-chiaro);
+}
+.article-card .meta {
+  font-size: 0.95rem;
+  color: var(--colore-testo-secondario);
+  margin-bottom: 15px;
+}
+/* Stili dinamici per categorie */
+.category-tag {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-decoration: none;
+  margin-right: 5px;
+  border: 1px solid transparent;
+}
+/* Colori per categoria (basati sulle emoji) */
+.category-tag[data-category*="🥗"] { background: #e6f7f2; color: #059669; border-color: #a7f3d0; }
+.category-tag[data-category*="🔬"] { background: #e0f2fe; color: #0284c7; border-color: #bae6fd; }
+.category-tag[data-category*="🏃‍♂️"] { background: #fffbeb; color: #d97706; border-color: #fde68a; }
+.category-tag[data-category*="💊"] { background: #fef2f2; color: #dc2626; border-color: #fecaca; }
+
+.article-card p {
+  font-size: 1.1rem;
+  color: var(--colore-testo-secondario);
+}
+.article-card .read-more {
+  display: inline-block;
+  background: var(--colore-primario-chiaro);
+  color: white;
+  padding: 10px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+.article-card .read-more:hover {
+  background: var(--colore-primario-scuro);
+}
+
+/* Link Categorie (Home Page) */
+.category-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+.category-link {
+  display: inline-block;
+  background: var(--colore-bianco);
+  color: var(--colore-primario-scuro);
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: 1px solid var(--colore-bordo);
+}
+.category-link:hover {
+  background: var(--colore-primario-chiaro);
+  color: var(--colore-bianco);
+  border-color: var(--colore-primario-chiaro);
+  transform: translateY(-2px);
+}
+
+/* --- 3. Footer (AdSense Ready) --- */
+.site-footer {
+  background: var(--colore-primario-scuro);
+  color: #a0aec0;
+  padding: 40px 0;
+  margin-top: 60px;
+  text-align: center;
+}
+.footer-nav {
+  margin-bottom: 20px;
+}
+.footer-nav a {
+  color: #e2e8f0;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.footer-nav a:hover {
+  text-decoration: underline;
+}
+.footer-disclaimer {
+  font-size: 0.85rem;
+  max-width: 700px;
+  margin: 0 auto;
+  opacity: 0.8;
+}
+
+/* --- 4. Stili Articolo Singolo (da Prompt v6.0) --- */
+.article-header { margin-bottom: 30px; border-bottom: 1px solid var(--colore-bordo); padding-bottom: 30px; }
+.article-title { font-size: 2.8rem; font-weight: 800; color: var(--colore-primario-scuro); margin: 20px 0 15px 0; line-height: 1.3; }
+.article-meta { font-size: 1rem; color: var(--colore-testo-secondario); }
+.article-content { font-size: 1.15rem; line-height: 1.9; }
+
+/* Limita la larghezza del testo per leggibilità */
+.article-content > p,
+.article-content > ul,
+.article-content > ol {
+  max-width: 720px; /* Larghezza ideale per la lettura */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+article h2 { font-size: 2rem; color: var(--colore-primario-scuro); margin-top: 50px; padding-bottom: 10px; border-bottom: 2px solid var(--colore-bordo); max-width: 720px; margin-left: auto; margin-right: auto; }
+article h3 { font-size: 1.6rem; color: var(--colore-primario-medio); margin-top: 40px; max-width: 720px; margin-left: auto; margin-right: auto; }
+article a { color: var(--colore-primario-chiaro); text-decoration: none; font-weight: 600; }
+article a:hover { text-decoration: underline; }
+article blockquote { border-left: 4px solid var(--colore-primario-chiaro); background: #f0f9ff; padding: 15px 20px; margin: 25px auto; font-style: italic; max-width: 720px; }
+
+/* (Dichiarazione Trasparenza) */
+.transparency-notice {
+  background: #f0f8ff;
+  padding: 1.5em;
+  border-left: 4px solid #3498db;
+  margin: 2em auto;
+  border-radius: 4px;
+  max-width: 720px;
+}
+/* (Infografica SVG) */
+.infographic-container {
+  margin: 2em 0; /* SVG/CTA sono a larghezza piena */
+  text-align: center;
+}
+.infographic-container figcaption {
+  font-size: 0.9rem;
+  color: var(--colore-testo-secondario);
+  margin-top: 10px;
+  font-style: italic;
+}
+
+/* Stili Tabelle (Dal Prompt v6.0) */
+.table-wrapper {
+  overflow-x: auto;
+  margin: 25px 0; /* A larghezza piena */
+  border-radius: 12px;
+  border: 1px solid var(--colore-bordo);
+  box-shadow: 0 4px 12px var(--colore-ombra);
+}
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+.styled-table caption {
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 15px;
+  background: #f9fafb;
+  color: var(--colore-primario-scuro);
+}
+.styled-table th {
+  background: var(--colore-primario-scuro);
+  color: white;
+  padding: 16px 20px;
+  text-align: left;
+}
+.styled-table td {
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--colore-bordo);
+}
+.styled-table tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+/* Stili CTA Box (Dal Prompt v6.0) */
+.cta-box {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 2.5em;
+  border-radius: 12px;
+  margin: 2.5em 0; /* A larghezza piena */
+  text-align: center;
+  color: white;
+}
+.cta-box h3 {
+  color: white;
+  font-size: 1.8rem;
+}
+
+/* Responsive Mobile */
+@media (max-width: 768px) {
+  body { font-size: 16px; }
+  .header-container { flex-direction: column; gap: 15px; }
+  .main-nav ul { justify-content: center; }
+  .article-title { font-size: 2.2rem; }
+  article h2 { font-size: 1.8rem; }
+  article h3 { font-size: 1.4rem; }
+  .article-card { padding: 20px; }
+  .footer-nav a { margin: 0 8px; }
+}
+
+
+

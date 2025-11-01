@@ -1,0 +1,12 @@
+# File generati dal build (opzionale se fai build locale)
+# index.html
+# categorie/
+# sitemap.xml
+# robots.txt
+# feed.xml
+
+# Dipendenze di Node
+node_modules/
+
+# File di sistema
+.DS_Store
